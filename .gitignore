@@ -1,0 +1,48 @@
+# Logisim-evolution
+*.circ.autosave
+*.circ~
+
+# Intel Quartus Prime
+db/
+incremental_db/
+output_files/
+simulation/
+*.qws
+*.bak
+*.done
+*.jdi
+*.pin
+*.sld
+*.sof
+*.pof
+*.jic
+
+# Quartus generated files
+*.rpt
+*.smsg
+*.summary
+
+# ModelSim / QuestaSim
+work/
+transcript
+*.wlf
+*.vstf
+
+# Temporary files
+*.tmp
+*.log
+*~
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Build artifacts
+build/
+output/
